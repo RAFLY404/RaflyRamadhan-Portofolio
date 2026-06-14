@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-navy-950 text-white font-sans antialiased;
+  background-color: #05070d;
+}
+
+::selection {
+  background-color: rgba(34, 211, 238, 0.3);
+  color: white;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #05070d;
+}
+::-webkit-scrollbar-thumb {
+  background: #152033;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1f2d47;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/[0.03] backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+  .glass-card-hover {
+    @apply transition-all duration-300 hover:bg-white/[0.06] hover:border-accent/30 hover:shadow-[0_0_30px_-10px_rgba(34,211,238,0.4)];
+  }
+  .section-padding {
+    @apply px-6 sm:px-10 lg:px-20 py-20 md:py-28;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-white via-cyan-200 to-accent bg-clip-text text-transparent;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-accent text-navy-950 font-semibold transition-all duration-300 hover:bg-cyan-300 hover:shadow-[0_0_25px_-5px_rgba(34,211,238,0.6)];
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-white/15 text-white font-medium transition-all duration-300 hover:border-accent/50 hover:bg-white/5;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight;
+  }
+  .section-subtitle {
+    @apply text-gray-400 mt-3 text-base md:text-lg max-w-2xl;
+  }
+  .tag {
+    @apply inline-flex items-center text-xs font-medium px-3 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300;
+  }
+}
