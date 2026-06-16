@@ -7,7 +7,7 @@ const journey = [
     period: '2024 — Present',
     title: 'Computer Science Student',
     place: 'BINUS University',
-    text: 'Studying the foundations of computing — algorithms, data structures, databases, and software engineering — while applying what I learn through hands-on projects.',
+    text: 'Studying the foundations of computing - algorithms, data structures, databases, and software engineering - while applying what I learn through hands-on projects.',
   },
   {
     icon: Code2,
@@ -21,7 +21,7 @@ const journey = [
     period: 'Ongoing',
     title: 'Building Real-World Projects',
     place: 'Personal & Academic',
-    text: 'Designing and shipping projects across domains — point-of-sale systems, ML-powered web apps, NLP experiments — to turn theory into practical skill.',
+    text: 'Designing and shipping projects across domains - point-of-sale systems, ML-powered web apps, NLP experiments - to turn theory into practical skill.',
   },
   {
     icon: TrendingUp,

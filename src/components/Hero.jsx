@@ -193,7 +193,7 @@ export default function Hero() {
               className="mt-6 text-gray-400 text-base md:text-lg max-w-2xl leading-relaxed"
             >
               A Computer Science student at BINUS University who enjoys working
-              across both the frontend and backend — designing user-friendly
+              across both the frontend and backend - designing user-friendly
               interfaces, building reliable server-side systems, and connecting
               everything into complete digital products that bring real value.
             </motion.p>

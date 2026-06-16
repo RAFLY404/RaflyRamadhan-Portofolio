@@ -19,7 +19,7 @@ export default function Skills() {
           </h2>
           <p className="section-subtitle">
             A snapshot of the stack I use to design, build, and ship full
-            applications — from pixel to database.
+            applications - from pixel to database.
           </p>
         </motion.div>
 

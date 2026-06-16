@@ -41,7 +41,7 @@ export default function About() {
             A curious developer with a <span className="gradient-text">builder&apos;s mindset</span>
           </h2>
           <p className="section-subtitle">
-            I&apos;m Rafly — a Computer Science student at BINUS University and a
+            I&apos;m Rafly - a Computer Science student at BINUS University and a
             Fullstack Developer who loves turning ideas into real, working
             software. I enjoy the full journey of building: from designing clean
             interfaces, to architecting backend services and databases, to

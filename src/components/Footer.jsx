@@ -9,7 +9,7 @@ export default function Footer() {
           <p className="font-semibold text-white">Rafly Ramadhan</p>
           <p className="text-sm text-gray-500 mt-1 flex items-center gap-1 justify-center md:justify-start">
             Built with React, JavaScript, and Tailwind CSS
-            <Heart className="w-3.5 h-3.5 text-accent fill-accent" />
+            {/* <Heart className="w-3.5 h-3.5 text-accent fill-accent" /> */}
           </p>
         </div>
 
